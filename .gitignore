@@ -1,0 +1,4 @@
+# Node / tooling (not needed for static site)
+node_modules/
+dist/
+.env
